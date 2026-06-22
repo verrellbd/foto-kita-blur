@@ -1,0 +1,8 @@
+venv/
+__pycache__/
+*.pyc
+data.csv
+model.joblib
+model.onnx
+web/model.onnx
+out_*.jpg
